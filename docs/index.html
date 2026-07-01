@@ -1,0 +1,49 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard Kit — de un CSV a un dashboard visual</title>
+<meta name="description" content="Convierte un CSV o Excel en un dashboard visual: HTML con KPIs y grafico + Excel con grafico nativo.">
+<style>
+  :root{--bg:#0a0f15;--panel:#16212e;--card:#1b2836;--ink:#eaf2f7;--muted:#8aa0b2;--line:#26384a;--accent:#2dd4bf}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--ink);font-family:'Segoe UI',system-ui,sans-serif;line-height:1.5}
+  .wrap{max-width:960px;margin:0 auto;padding:0 24px}
+  nav{position:sticky;top:0;background:rgba(10,15,21,.75);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;justify-content:space-between;align-items:center;height:64px}
+  .brand{display:flex;gap:12px;align-items:center;font-weight:800}
+  .mark{width:34px;height:34px;border-radius:9px;background:linear-gradient(135deg,var(--accent),#0ea5a0);display:grid;place-items:center;color:#06231f;font-weight:900}
+  .btn{display:inline-flex;gap:8px;align-items:center;padding:13px 22px;border-radius:11px;font-weight:700;border:0;cursor:pointer}
+  .btn-p{background:var(--accent);color:#06231f}
+  .hero{padding:84px 0 60px;text-align:center;background:radial-gradient(700px 380px at 50% -10%,rgba(45,212,191,.16),transparent 60%)}
+  .kick{color:var(--accent);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:13px}
+  h1{font-size:54px;line-height:1.05;letter-spacing:-.025em;margin:18px 0}
+  h1 .hl{color:var(--accent)}
+  .sub{color:var(--muted);font-size:20px;max-width:620px;margin:0 auto 28px}
+  section{padding:64px 0;border-top:1px solid var(--line)}
+  h2{font-size:34px;letter-spacing:-.02em;margin-bottom:12px}
+  .lead{color:var(--muted);font-size:18px;max-width:640px}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}
+  @media(max-width:800px){.grid{grid-template-columns:1fr}h1{font-size:38px}}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px}
+  .card .ico{font-size:26px;margin-bottom:12px}
+  .card h3{font-size:19px;margin-bottom:6px}.card p{color:var(--muted);font-size:15px}
+  .code{background:#0c141d;border:1px solid var(--line);border-radius:12px;padding:20px;margin-top:28px;font-family:Consolas,monospace;font-size:14px;color:#cfe3ee;overflow:auto}
+  footer{border-top:1px solid var(--line);padding:34px 0;color:var(--muted);font-size:14px;text-align:center}
+</style></head><body>
+<nav><div class="wrap"><div class="brand"><span class="mark">DK</span> Dashboard Kit</div>
+<a class="btn btn-p" href="https://github.com/cesarromerodelpalacio/dashboard-kit" target="_blank" rel="noopener">Ver en GitHub</a></div></nav>
+<header class="hero"><div class="wrap">
+<span class="kick">Datos que se ven</span>
+<h1>De un CSV<br><span class="hl">a un dashboard visual.</span></h1>
+<p class="sub">KPIs, grafico de barras y tendencia en un HTML limpio, mas un Excel con grafico nativo. Un comando.</p>
+<a class="btn btn-p" href="https://github.com/cesarromerodelpalacio/dashboard-kit" target="_blank" rel="noopener">Ver el proyecto</a>
+</div></header>
+<section><div class="wrap"><h2>Que hace</h2><p class="lead">Apuntas tu archivo, eliges categoria y valor, y tienes el dashboard.</p>
+<div class="grid">
+<div class="card"><div class="ico">&#128202;</div><h3>KPIs automaticos</h3><p>Total, media, registros y numero de categorias, calculados solos.</p></div>
+<div class="card"><div class="ico">&#128200;</div><h3>Grafico + tendencia</h3><p>Barras por categoria y evolucion por fecha si la hay.</p></div>
+<div class="card"><div class="ico">&#128193;</div><h3>HTML + Excel</h3><p>Dashboard web y Excel con grafico nativo, listos para compartir.</p></div>
+</div>
+<div class="code">dashkit ventas.csv --category region --value sales --date date --title "Ventas Q2"</div>
+</div></section>
+<footer>Dashboard Kit &middot; Licencia MIT &middot; Hecho por Cesar Romero del Palacio</footer>
+</body></html>

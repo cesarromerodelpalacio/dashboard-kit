@@ -1,0 +1,10 @@
+date,region,product,sales,units
+2026-06-28,Norte,Alfa,1200,40
+2026-06-28,Sur,Alfa,980,33
+2026-06-28,Centro,Beta,1500,55
+2026-06-29,Norte,Beta,1750,60
+2026-06-29,Sur,Alfa,640,22
+2026-06-29,Centro,Alfa,1320,44
+2026-06-30,Norte,Beta,2100,70
+2026-06-30,Sur,Beta,890,30
+2026-06-30,Centro,Alfa,1610,54

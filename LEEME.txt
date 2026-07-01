@@ -1,0 +1,9 @@
+DASHBOARD KIT
+=============
+Convierte un CSV/Excel en un dashboard visual (HTML + Excel con grafico).
+
+Uso rapido (con Python):
+  pip install -e .
+  dashkit examples\sample_sales.csv --category region --value sales --date date
+
+Ejemplo incluido: examples\sample_sales.csv
